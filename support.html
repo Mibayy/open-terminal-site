@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — Open Terminal</title>
+<style>
+  :root { color-scheme: dark light; }
+  body { margin: 0 auto; padding: 2.5rem 1.25rem 5rem; max-width: 42rem;
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    background: #0F1012; color: #E8E9EC; }
+  h1 { font-size: 1.75rem; margin: 0 0 1.5rem; letter-spacing: -.01em; }
+  h2 { font-size: 1.05rem; margin: 2.5rem 0 .5rem; }
+  p, li { color: #A0A3AD; }
+  strong { color: #E8E9EC; }
+  a { color: #8B8DF2; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .9em; color: #E8E9EC; }
+  .cta { display: inline-block; margin: 1rem 0 2rem; padding: .8rem 1.4rem;
+    background: #8B8DF2; color: #0F1012; text-decoration: none; border-radius: 10px; font-weight: 600; }
+  footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,.09);
+    color: #6E717A; font-size: .85rem; }
+</style>
+</head>
+<body>
+<h1>Support — Open Terminal</h1>
+
+<p>Un problème, une idée, une question : écris-moi. Je réponds moi-même, il n'y
+a personne d'autre.</p>
+
+<a class="cta" href="mailto:louis.michalot@gmail.com?subject=Open%20Terminal">Écrire</a>
+
+<p>Depuis l'app, <strong>Réglages → Aide et soutien</strong> ouvre un message
+déjà rempli de la version et du modèle d'appareil. Ça évite un aller-retour.</p>
+
+<h2>Ce qu'il me faut pour t'aider</h2>
+<ul>
+  <li>ce que tu faisais, et ce que tu attendais</li>
+  <li>ce qui s'est passé à la place — une capture vaut dix lignes</li>
+  <li>la version de l'app, en bas des Réglages</li>
+</ul>
+
+<h2>Les questions déjà posées</h2>
+
+<h2>« Mon travail s'arrête quand je quitte l'app »</h2>
+<p>Vérifie que <strong>Ne pas perdre mon travail</strong> est activé dans la
+fiche du serveur, et que <code>tmux</code> est installé dessus
+(<code>apt install tmux</code>). Sans lui, iOS suspend l'app, la connexion
+meurt, et ce qui tournait meurt avec elle : aucune app iOS n'y échappe.</p>
+
+<h2>« L'assistant dit qu'il n'est pas disponible »</h2>
+<p>Il utilise le modèle embarqué d'Apple. Il faut un appareil compatible avec
+Apple Intelligence, la fonction activée dans les réglages du système, et que
+le modèle ait fini de se télécharger.</p>
+
+<h2>« L'app me demande de vérifier une empreinte »</h2>
+<p>C'est volontaire, et c'est la seule protection réelle contre une
+interception. Compare la chaîne affichée avec ce que rend
+<code>ssh-keygen -lf /etc/ssh/ssh_host_ed25519_key.pub</code> sur le serveur.
+Si elle a changé sans raison, ne continue pas.</p>
+
+<h2>Confidentialité</h2>
+<p>L'app ne collecte rien et n'a pas de serveur.
+<a href="privacy.html">La politique complète</a>.</p>
+
+<footer>Open Terminal · <a href="mailto:louis.michalot@gmail.com">louis.michalot@gmail.com</a></footer>
+</body>
+</html>
