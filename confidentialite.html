@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confidentialité — Open Terminal</title>
+<style>
+  :root { color-scheme: dark light; }
+  body { margin: 0 auto; padding: 2.5rem 1.25rem 5rem; max-width: 42rem;
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    background: #0F1012; color: #E8E9EC; }
+  h1 { font-size: 1.75rem; margin: 0 0 .5rem; letter-spacing: -.01em; }
+  h2 { font-size: 1.05rem; margin: 2.5rem 0 .75rem; color: #E8E9EC; }
+  p, li { color: #A0A3AD; }
+  strong { color: #E8E9EC; }
+  a { color: #8B8DF2; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .9em; color: #E8E9EC; }
+  .date { color: #6E717A; font-size: .85rem; margin-bottom: 1rem; }
+  .langue { font-size: .85rem; margin: 0 0 2.5rem; }
+  .cta { display: inline-block; margin: 1rem 0 2rem; padding: .8rem 1.4rem;
+    background: #8B8DF2; color: #0F1012; text-decoration: none; border-radius: 10px; font-weight: 600; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .9rem; }
+  th, td { text-align: left; padding: .55rem .6rem; border-bottom: 1px solid rgba(255,255,255,.09); vertical-align: top; }
+  th { color: #6E717A; font-weight: 500; }
+  footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,.09);
+    color: #6E717A; font-size: .85rem; }
+</style>
+</head>
+<body>
+<h1>Politique de confidentialité — Open Terminal</h1>
+<p class="date">Dernière mise à jour : 8 août 2026</p>
+<p class="langue"><a href="privacy.html">English version</a></p>
+
+<h2>Ce que l'app collecte</h2>
+<p><strong>Rien.</strong> Ce n'est pas une formule de style, c'est une
+propriété de l'architecture : il n'existe aucun serveur derrière l'app. Le
+téléphone parle directement à vos machines, et il n'y a nulle part où une
+donnée pourrait être envoyée.</p>
+<ul>
+  <li>Aucun compte, aucune inscription.</li>
+  <li>Aucune télémétrie, aucune statistique d'usage, aucun outil de mesure tiers.</li>
+  <li>Aucune publicité, aucun identifiant publicitaire.</li>
+  <li>Aucun suivi entre applications.</li>
+</ul>
+
+<h2>Ce qui reste sur votre appareil</h2>
+<table>
+  <tr><th>Donnée</th><th>Où</th><th>Protection</th></tr>
+  <tr><td>Adresses de vos serveurs</td><td>fichier de l'app</td><td>protection du système</td></tr>
+  <tr><td>Mots de passe</td><td>trousseau iOS</td><td>appareil déverrouillé uniquement, jamais copié vers un autre appareil</td></tr>
+  <tr><td>Clé SSH de l'appareil</td><td>Secure Enclave</td><td>ne quitte jamais la puce, non exportable</td></tr>
+  <tr><td>Empreintes des serveurs connus</td><td>fichier de l'app</td><td>protection du système</td></tr>
+  <tr><td>Transcript des sessions</td><td>fichier de l'app</td><td><strong>chiffré</strong>, clé au trousseau</td></tr>
+  <tr><td>Notes et commandes gardées</td><td>conteneur partagé avec le widget</td><td>protection du système</td></tr>
+</table>
+<p>Rien de tout cela n'est synchronisé ni sauvegardé ailleurs par l'app.</p>
+
+<h2>Ce qui sort du téléphone</h2>
+<p>Uniquement ce que vous tapez, vers <strong>le serveur que vous avez
+désigné</strong>, par une connexion SSH chiffrée que vous établissez
+vous-même.</p>
+<p>L'assistant ne fait pas exception : il utilise le modèle embarqué d'Apple,
+qui s'exécute <strong>sur l'appareil</strong>. Le contenu de votre terminal ne
+part chez personne, pas même chez Apple.</p>
+
+<h2>Le transcript, en clair</h2>
+<p>Il enregistre ce qui a défilé à l'écran, ce qui inclut parfois ce qui
+n'aurait pas dû : un jeton affiché par erreur, un mot de passe écho'é, une
+variable d'environnement. C'est pour cela qu'il est chiffré au repos,
+plafonné, et effaçable en un geste depuis les réglages. Il peut aussi être
+désactivé.</p>
+
+<h2>Vos droits</h2>
+<p>Toutes vos données étant sur votre appareil et nulle part ailleurs :</p>
+<ul>
+  <li><strong>Les consulter</strong> : elles sont dans l'app.</li>
+  <li><strong>Les effacer</strong> : supprimez l'app, ou utilisez « tout
+      effacer » dans les réglages pour les transcripts.</li>
+  <li><strong>Les exporter</strong> : la sauvegarde iCloud de votre appareil
+      les emporte si vous l'avez activée ; c'est une fonction du système, pas
+      de l'app.</li>
+</ul>
+<p>Il n'y a personne à contacter pour une demande d'accès ou de suppression :
+il n'existe aucune copie de vos données ailleurs que sur votre téléphone.</p>
+
+<h2>Contact</h2>
+<p><a href="mailto:louis.michalot@gmail.com">louis.michalot@gmail.com</a></p>
+
+<footer>Open Terminal · <a href="assistance.html">Assistance</a> ·
+<a href="mailto:louis.michalot@gmail.com">louis.michalot@gmail.com</a></footer>
+</body>
+</html>
